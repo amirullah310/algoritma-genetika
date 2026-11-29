@@ -1,0 +1,1583 @@
+{
+ "soal1": {
+  "best_known": {
+   "1": 33.0,
+   "2": 70.0,
+   "3": 88.0
+  },
+  "skenario": {
+   "1": {
+    "rata2": 33.0,
+    "terbaik": 33.0,
+    "terburuk": 33.0,
+    "std": 0.0,
+    "terjadwal_rata2": 8,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 0,
+    "generasi_rata2": 0,
+    "waktu_rata2": 0.183,
+    "capai_target": 10,
+    "n_sesi": 8,
+    "n_kuliah": 3,
+    "f_maks": 33,
+    "manual_fitness": 21.0,
+    "manual_terjadwal": 6,
+    "manual_bentrok": 2,
+    "manual_lunak": 0,
+    "awal_terbaik_rata2": 33.0,
+    "awal_rata2": 21.79,
+    "ruang_solusi": "1.30e+14"
+   },
+   "2": {
+    "rata2": 70.0,
+    "terbaik": 70.0,
+    "terburuk": 70.0,
+    "std": 0.0,
+    "terjadwal_rata2": 19,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 0,
+    "generasi_rata2": 17.1,
+    "waktu_rata2": 0.274,
+    "capai_target": 10,
+    "n_sesi": 19,
+    "n_kuliah": 7,
+    "f_maks": 70,
+    "manual_fitness": 12.0,
+    "manual_terjadwal": 9,
+    "manual_bentrok": 11,
+    "manual_lunak": 0,
+    "awal_terbaik_rata2": 42.0,
+    "awal_rata2": 11.57,
+    "ruang_solusi": "3.81e+31"
+   },
+   "3": {
+    "rata2": 86.4,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.02,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 85.9,
+    "waktu_rata2": 0.331,
+    "capai_target": 1,
+    "n_sesi": 26,
+    "n_kuliah": 11,
+    "f_maks": 98,
+    "manual_fitness": -23.0,
+    "manual_terjadwal": 8,
+    "manual_bentrok": 24,
+    "manual_lunak": 3,
+    "awal_terbaik_rata2": 15.3,
+    "awal_rata2": -20.22,
+    "ruang_solusi": "3.60e+42"
+   }
+  },
+  "populasi": {
+   "10": {
+    "rata2": 76.3,
+    "terbaik": 85.0,
+    "terburuk": 60.0,
+    "std": 6.99,
+    "terjadwal_rata2": 23.8,
+    "bentrok_rata2": 2.6,
+    "lunak_rata2": 9.8,
+    "generasi_rata2": 116.7,
+    "waktu_rata2": 0.065,
+    "capai_target": 0
+   },
+   "20": {
+    "rata2": 82.2,
+    "terbaik": 87.0,
+    "terburuk": 71.0,
+    "std": 4.4,
+    "terjadwal_rata2": 25.1,
+    "bentrok_rata2": 1,
+    "lunak_rata2": 11,
+    "generasi_rata2": 129.1,
+    "waktu_rata2": 0.142,
+    "capai_target": 0
+   },
+   "50": {
+    "rata2": 86.4,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.02,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 85.9,
+    "waktu_rata2": 0.337,
+    "capai_target": 1
+   },
+   "100": {
+    "rata2": 87.2,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 0.87,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 10.8,
+    "generasi_rata2": 77.7,
+    "waktu_rata2": 0.644,
+    "capai_target": 4
+   }
+  },
+  "generasi": {
+   "50": {
+    "rata2": 81.7,
+    "terbaik": 88.0,
+    "terburuk": 72.0,
+    "std": 5.4,
+    "terjadwal_rata2": 25.2,
+    "bentrok_rata2": 0.7,
+    "lunak_rata2": 12.2,
+    "generasi_rata2": 37.8,
+    "waktu_rata2": 0.082,
+    "capai_target": 1
+   },
+   "100": {
+    "rata2": 85.7,
+    "terbaik": 88.0,
+    "terburuk": 79.0,
+    "std": 2.49,
+    "terjadwal_rata2": 25.9,
+    "bentrok_rata2": 0.1,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 69.3,
+    "waktu_rata2": 0.158,
+    "capai_target": 1
+   },
+   "200": {
+    "rata2": 86.4,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.02,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 85.9,
+    "waktu_rata2": 0.348,
+    "capai_target": 1
+   },
+   "500": {
+    "rata2": 86.8,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.08,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.2,
+    "generasi_rata2": 173,
+    "waktu_rata2": 0.786,
+    "capai_target": 3
+   }
+  },
+  "mutasi": {
+   "0.001": {
+    "rata2": 75.7,
+    "terbaik": 87.0,
+    "terburuk": 68.0,
+    "std": 5.27,
+    "terjadwal_rata2": 23.8,
+    "bentrok_rata2": 2.3,
+    "lunak_rata2": 9.7,
+    "generasi_rata2": 127.3,
+    "waktu_rata2": 0.316,
+    "capai_target": 0
+   },
+   "0.01": {
+    "rata2": 84.5,
+    "terbaik": 88.0,
+    "terburuk": 80.0,
+    "std": 2.8,
+    "terjadwal_rata2": 25.6,
+    "bentrok_rata2": 0.4,
+    "lunak_rata2": 11.3,
+    "generasi_rata2": 74.1,
+    "waktu_rata2": 0.308,
+    "capai_target": 1
+   },
+   "0.05": {
+    "rata2": 86.4,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.02,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 85.9,
+    "waktu_rata2": 0.321,
+    "capai_target": 1
+   },
+   "0.1": {
+    "rata2": 84.4,
+    "terbaik": 87.0,
+    "terburuk": 81.0,
+    "std": 2.29,
+    "terjadwal_rata2": 25.6,
+    "bentrok_rata2": 0.5,
+    "lunak_rata2": 11.2,
+    "generasi_rata2": 149.7,
+    "waktu_rata2": 0.336,
+    "capai_target": 0
+   },
+   "0.3": {
+    "rata2": 50.6,
+    "terbaik": 55.0,
+    "terburuk": 47.0,
+    "std": 2.5,
+    "terjadwal_rata2": 19.5,
+    "bentrok_rata2": 7,
+    "lunak_rata2": 9.3,
+    "generasi_rata2": 144.4,
+    "waktu_rata2": 0.349,
+    "capai_target": 0
+   },
+   "0.5": {
+    "rata2": 42.1,
+    "terbaik": 57.0,
+    "terburuk": 37.0,
+    "std": 5.49,
+    "terjadwal_rata2": 17.8,
+    "bentrok_rata2": 8,
+    "lunak_rata2": 9.6,
+    "generasi_rata2": 81.2,
+    "waktu_rata2": 0.359,
+    "capai_target": 0
+   }
+  },
+  "crossover_pc": {
+   "0.5": {
+    "rata2": 86.1,
+    "terbaik": 88.0,
+    "terburuk": 82.0,
+    "std": 1.76,
+    "terjadwal_rata2": 25.8,
+    "bentrok_rata2": 0.2,
+    "lunak_rata2": 11.1,
+    "generasi_rata2": 146.5,
+    "waktu_rata2": 0.309,
+    "capai_target": 1
+   },
+   "0.7": {
+    "rata2": 85.4,
+    "terbaik": 88.0,
+    "terburuk": 82.0,
+    "std": 2.11,
+    "terjadwal_rata2": 25.7,
+    "bentrok_rata2": 0.4,
+    "lunak_rata2": 10.9,
+    "generasi_rata2": 110.7,
+    "waktu_rata2": 0.344,
+    "capai_target": 1
+   },
+   "0.8": {
+    "rata2": 86.4,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.02,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 85.9,
+    "waktu_rata2": 0.326,
+    "capai_target": 1
+   },
+   "0.9": {
+    "rata2": 87.2,
+    "terbaik": 88.0,
+    "terburuk": 86.0,
+    "std": 0.87,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 10.8,
+    "generasi_rata2": 91.4,
+    "waktu_rata2": 0.327,
+    "capai_target": 5
+   },
+   "1.0": {
+    "rata2": 86.8,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 0.87,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.2,
+    "generasi_rata2": 73.7,
+    "waktu_rata2": 0.328,
+    "capai_target": 2
+   }
+  },
+  "operator": {
+   "Turnamen + uniform": {
+    "rata2": 86.4,
+    "terbaik": 88.0,
+    "terburuk": 85.0,
+    "std": 1.02,
+    "terjadwal_rata2": 26,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 11.6,
+    "generasi_rata2": 85.9,
+    "waktu_rata2": 0.318,
+    "capai_target": 1
+   },
+   "Turnamen + satu titik": {
+    "rata2": 85.7,
+    "terbaik": 88.0,
+    "terburuk": 83.0,
+    "std": 1.73,
+    "terjadwal_rata2": 25.7,
+    "bentrok_rata2": 0.3,
+    "lunak_rata2": 11.1,
+    "generasi_rata2": 88.1,
+    "waktu_rata2": 0.304,
+    "capai_target": 2
+   },
+   "Roulette + uniform": {
+    "rata2": 84.3,
+    "terbaik": 87.0,
+    "terburuk": 79.0,
+    "std": 2.37,
+    "terjadwal_rata2": 25.7,
+    "bentrok_rata2": 0.3,
+    "lunak_rata2": 12.1,
+    "generasi_rata2": 140,
+    "waktu_rata2": 0.351,
+    "capai_target": 0
+   }
+  },
+  "berulang": {
+   "2": {
+    "rata2": 70.0,
+    "terbaik": 70.0,
+    "terburuk": 70.0,
+    "std": 0.0,
+    "terjadwal_rata2": 19,
+    "bentrok_rata2": 0,
+    "lunak_rata2": 0,
+    "generasi_rata2": 19.7,
+    "waktu_rata2": 0.268,
+    "capai_target": 30,
+    "nilai": [
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0
+    ]
+   },
+   "3": {
+    "rata2": 86.6,
+    "terbaik": 88.0,
+    "terburuk": 84.0,
+    "std": 1.25,
+    "terjadwal_rata2": 25.97,
+    "bentrok_rata2": 0.03,
+    "lunak_rata2": 11.27,
+    "generasi_rata2": 98.2,
+    "waktu_rata2": 0.339,
+    "capai_target": 9,
+    "nilai": [
+     87.0,
+     87.0,
+     85.0,
+     88.0,
+     87.0,
+     87.0,
+     85.0,
+     85.0,
+     87.0,
+     86.0,
+     88.0,
+     86.0,
+     86.0,
+     88.0,
+     85.0,
+     88.0,
+     86.0,
+     87.0,
+     84.0,
+     87.0,
+     84.0,
+     88.0,
+     88.0,
+     88.0,
+     86.0,
+     85.0,
+     87.0,
+     87.0,
+     88.0,
+     88.0
+    ]
+   }
+  },
+  "jadwal_terbaik": {
+   "2": {
+    "fitness": 70.0,
+    "terjadwal": 19,
+    "bentrok": 0,
+    "lunak": 0,
+    "kromosom": [
+     19,
+     39,
+     55,
+     8,
+     42,
+     76,
+     91,
+     63,
+     27,
+     29,
+     15,
+     5,
+     11,
+     26,
+     1,
+     13,
+     4,
+     28,
+     17
+    ],
+    "baris": [
+     [
+      "Senin",
+      "07.00",
+      "08.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Senin",
+      "08.00",
+      "11.00",
+      "Analisis & Desain Algoritma",
+      "Kuliah",
+      true
+     ],
+     [
+      "Senin",
+      "13.00",
+      "16.00",
+      "Pemrograman Web",
+      "Kuliah",
+      true
+     ],
+     [
+      "Selasa",
+      "06.00",
+      "07.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Selasa",
+      "08.00",
+      "11.00",
+      "Basis Data",
+      "Kuliah",
+      true
+     ],
+     [
+      "Selasa",
+      "13.00",
+      "15.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Selasa",
+      "17.00",
+      "19.00",
+      "Organisasi",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Selasa",
+      "20.00",
+      "22.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "08.00",
+      "10.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "10.00",
+      "12.00",
+      "Jaringan Komputer",
+      "Kuliah",
+      true
+     ],
+     [
+      "Rabu",
+      "16.00",
+      "18.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "19.00",
+      "21.00",
+      "Organisasi",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Kamis",
+      "07.00",
+      "08.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Kamis",
+      "08.00",
+      "10.00",
+      "Statistika",
+      "Kuliah",
+      true
+     ],
+     [
+      "Kamis",
+      "13.00",
+      "16.00",
+      "Kecerdasan Buatan",
+      "Kuliah",
+      true
+     ],
+     [
+      "Kamis",
+      "17.00",
+      "19.00",
+      "Kursus bahasa",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Kamis",
+      "19.00",
+      "21.00",
+      "Organisasi",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Jumat",
+      "08.00",
+      "10.00",
+      "Bahasa Inggris",
+      "Kuliah",
+      true
+     ],
+     [
+      "Jumat",
+      "14.00",
+      "16.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Jumat",
+      "20.00",
+      "22.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "13.00",
+      "15.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "15.00",
+      "17.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "18.00",
+      "20.00",
+      "Kursus bahasa",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "14.00",
+      "16.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "16.00",
+      "17.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "20.00",
+      "22.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ]
+    ]
+   },
+   "3": {
+    "fitness": 88.0,
+    "terjadwal": 26,
+    "bentrok": 0,
+    "lunak": 10,
+    "kromosom": [
+     41,
+     50,
+     36,
+     52,
+     28,
+     5,
+     45,
+     74,
+     29,
+     84,
+     27,
+     59,
+     11,
+     5,
+     27,
+     23,
+     21,
+     0,
+     9,
+     24,
+     19,
+     20,
+     24,
+     17,
+     8,
+     6
+    ],
+    "baris": [
+     [
+      "Senin",
+      "08.00",
+      "11.00",
+      "Analisis & Desain Algoritma",
+      "Kuliah",
+      true
+     ],
+     [
+      "Senin",
+      "13.00",
+      "16.00",
+      "Pemrograman Web",
+      "Kuliah",
+      true
+     ],
+     [
+      "Senin",
+      "16.00",
+      "18.00",
+      "Organisasi",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Senin",
+      "18.00",
+      "20.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Selasa",
+      "08.00",
+      "11.00",
+      "Basis Data",
+      "Kuliah",
+      true
+     ],
+     [
+      "Selasa",
+      "13.00",
+      "16.00",
+      "Praktikum Basis Data",
+      "Kuliah",
+      true
+     ],
+     [
+      "Selasa",
+      "16.00",
+      "17.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Selasa",
+      "17.00",
+      "20.00",
+      "Kerja paruh waktu",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Selasa",
+      "20.00",
+      "22.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "06.00",
+      "07.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "08.00",
+      "10.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "10.00",
+      "12.00",
+      "Jaringan Komputer",
+      "Kuliah",
+      true
+     ],
+     [
+      "Rabu",
+      "14.00",
+      "17.00",
+      "Praktikum Jaringan",
+      "Kuliah",
+      true
+     ],
+     [
+      "Rabu",
+      "17.00",
+      "19.00",
+      "Organisasi",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Rabu",
+      "19.00",
+      "22.00",
+      "Kerja paruh waktu",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Kamis",
+      "08.00",
+      "10.00",
+      "Statistika",
+      "Kuliah",
+      true
+     ],
+     [
+      "Kamis",
+      "10.00",
+      "12.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Kamis",
+      "13.00",
+      "16.00",
+      "Kecerdasan Buatan",
+      "Kuliah",
+      true
+     ],
+     [
+      "Kamis",
+      "17.00",
+      "19.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Kamis",
+      "19.00",
+      "21.00",
+      "Kursus bahasa",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Jumat",
+      "07.00",
+      "08.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Jumat",
+      "08.00",
+      "10.00",
+      "Bahasa Inggris",
+      "Kuliah",
+      true
+     ],
+     [
+      "Jumat",
+      "10.00",
+      "12.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Jumat",
+      "14.00",
+      "16.00",
+      "Kewirausahaan",
+      "Kuliah",
+      true
+     ],
+     [
+      "Jumat",
+      "17.00",
+      "19.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Jumat",
+      "19.00",
+      "21.00",
+      "Kursus bahasa",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "06.00",
+      "07.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "08.00",
+      "10.00",
+      "Etika Profesi",
+      "Kuliah",
+      true
+     ],
+     [
+      "Sabtu",
+      "11.00",
+      "13.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "14.00",
+      "16.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "17.00",
+      "19.00",
+      "Organisasi",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Sabtu",
+      "19.00",
+      "22.00",
+      "Kerja paruh waktu",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "06.00",
+      "07.00",
+      "Olahraga",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "07.00",
+      "09.00",
+      "Belajar mandiri",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "15.00",
+      "17.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "17.00",
+      "19.00",
+      "Mengerjakan tugas",
+      "Kegiatan",
+      true
+     ],
+     [
+      "Minggu",
+      "19.00",
+      "22.00",
+      "Kerja paruh waktu",
+      "Kegiatan",
+      true
+     ]
+    ]
+   }
+  }
+ },
+ "soal2": {
+  "skenario": {
+   "1": {
+    "rata2": 470.0,
+    "terbaik": 470.0,
+    "terburuk": 470.0,
+    "std": 0.0,
+    "capai_optimum": 10,
+    "gap_rata2_persen": 0.0,
+    "generasi_rata2": 3.5,
+    "waktu_rata2": 0.0195,
+    "n_barang": 8,
+    "anggaran": 200000,
+    "total_harga_semua": 280000,
+    "optimum": 470,
+    "harga_optimum": 200000,
+    "waktu_dp": 0.0002,
+    "waktu_bf": 0.0003,
+    "manual": 335,
+    "harga_manual": 190000,
+    "greedy": 470,
+    "harga_greedy": 200000,
+    "ruang_solusi": "2.56e+02"
+   },
+   "2": {
+    "rata2": 909.0,
+    "terbaik": 909.0,
+    "terburuk": 909.0,
+    "std": 0.0,
+    "capai_optimum": 10,
+    "gap_rata2_persen": 0.0,
+    "generasi_rata2": 20,
+    "waktu_rata2": 0.0345,
+    "n_barang": 15,
+    "anggaran": 500000,
+    "total_harga_semua": 590000,
+    "optimum": 909,
+    "harga_optimum": 490000,
+    "waktu_dp": 0.0009,
+    "waktu_bf": 0.0603,
+    "manual": 877,
+    "harga_manual": 500000,
+    "greedy": 898,
+    "harga_greedy": 465000,
+    "ruang_solusi": "3.28e+04"
+   },
+   "3": {
+    "rata2": 2239.2,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 20.27,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.3,
+    "generasi_rata2": 72.5,
+    "waktu_rata2": 0.0534,
+    "n_barang": 50,
+    "anggaran": 1500000,
+    "total_harga_semua": 2952000,
+    "optimum": 2292,
+    "harga_optimum": 1497000,
+    "waktu_dp": 0.0158,
+    "waktu_bf": null,
+    "manual": 1852,
+    "harga_manual": 1494000,
+    "greedy": 2278,
+    "harga_greedy": 1473000,
+    "ruang_solusi": "1.13e+15"
+   }
+  },
+  "optimum": {
+   "1": 470,
+   "2": 909,
+   "3": 2292
+  },
+  "populasi": {
+   "10": {
+    "rata2": 2166.9,
+    "terbaik": 2209.0,
+    "terburuk": 2075.0,
+    "std": 42.16,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 5.46,
+    "generasi_rata2": 82.8,
+    "waktu_rata2": 0.0102
+   },
+   "20": {
+    "rata2": 2211.3,
+    "terbaik": 2273.0,
+    "terburuk": 2128.0,
+    "std": 39.99,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 3.52,
+    "generasi_rata2": 78.8,
+    "waktu_rata2": 0.0207
+   },
+   "50": {
+    "rata2": 2239.2,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 20.27,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.3,
+    "generasi_rata2": 72.5,
+    "waktu_rata2": 0.0536
+   },
+   "100": {
+    "rata2": 2238.7,
+    "terbaik": 2261.0,
+    "terburuk": 2221.0,
+    "std": 12.3,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.33,
+    "generasi_rata2": 68.8,
+    "waktu_rata2": 0.1038
+   }
+  },
+  "generasi": {
+   "25": {
+    "rata2": 2135.3,
+    "terbaik": 2177.0,
+    "terburuk": 2105.0,
+    "std": 19.68,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 6.84,
+    "generasi_rata2": 19.8,
+    "waktu_rata2": 0.0138
+   },
+   "50": {
+    "rata2": 2210.1,
+    "terbaik": 2269.0,
+    "terburuk": 2163.0,
+    "std": 32.25,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 3.57,
+    "generasi_rata2": 40.9,
+    "waktu_rata2": 0.0249
+   },
+   "100": {
+    "rata2": 2239.2,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 20.27,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.3,
+    "generasi_rata2": 72.5,
+    "waktu_rata2": 0.0491
+   },
+   "200": {
+    "rata2": 2266.6,
+    "terbaik": 2283.0,
+    "terburuk": 2238.0,
+    "std": 14.08,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 1.11,
+    "generasi_rata2": 172.7,
+    "waktu_rata2": 0.0949
+   },
+   "500": {
+    "rata2": 2278.9,
+    "terbaik": 2289.0,
+    "terburuk": 2257.0,
+    "std": 9.46,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 0.57,
+    "generasi_rata2": 361,
+    "waktu_rata2": 0.2407
+   }
+  },
+  "mutasi": {
+   "0.001": {
+    "rata2": 2066.4,
+    "terbaik": 2189.0,
+    "terburuk": 1932.0,
+    "std": 83.53,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 9.84,
+    "generasi_rata2": 43.1,
+    "waktu_rata2": 0.0434
+   },
+   "0.01": {
+    "rata2": 2250.4,
+    "terbaik": 2279.0,
+    "terburuk": 2223.0,
+    "std": 19.22,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 1.82,
+    "generasi_rata2": 69.5,
+    "waktu_rata2": 0.0508
+   },
+   "0.02": {
+    "rata2": 2265.8,
+    "terbaik": 2290.0,
+    "terburuk": 2242.0,
+    "std": 16.28,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 1.14,
+    "generasi_rata2": 68.8,
+    "waktu_rata2": 0.0576
+   },
+   "0.05": {
+    "rata2": 2239.2,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 20.27,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.3,
+    "generasi_rata2": 72.5,
+    "waktu_rata2": 0.0543
+   },
+   "0.1": {
+    "rata2": 2152.2,
+    "terbaik": 2192.0,
+    "terburuk": 2091.0,
+    "std": 26.94,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 6.1,
+    "generasi_rata2": 68.1,
+    "waktu_rata2": 0.0471
+   },
+   "0.3": {
+    "rata2": 2005.7,
+    "terbaik": 2087.0,
+    "terburuk": 1969.0,
+    "std": 35.04,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 12.49,
+    "generasi_rata2": 53.3,
+    "waktu_rata2": 0.0506
+   }
+  },
+  "crossover_pc": {
+   "0.5": {
+    "rata2": 2226.5,
+    "terbaik": 2253.0,
+    "terburuk": 2200.0,
+    "std": 17.47,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.86,
+    "generasi_rata2": 80.9,
+    "waktu_rata2": 0.0488
+   },
+   "0.7": {
+    "rata2": 2227.0,
+    "terbaik": 2262.0,
+    "terburuk": 2203.0,
+    "std": 17.29,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.84,
+    "generasi_rata2": 66.4,
+    "waktu_rata2": 0.0481
+   },
+   "0.8": {
+    "rata2": 2239.2,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 20.27,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.3,
+    "generasi_rata2": 72.5,
+    "waktu_rata2": 0.0577
+   },
+   "0.9": {
+    "rata2": 2232.7,
+    "terbaik": 2271.0,
+    "terburuk": 2187.0,
+    "std": 22.58,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.59,
+    "generasi_rata2": 76.7,
+    "waktu_rata2": 0.0571
+   },
+   "1.0": {
+    "rata2": 2231.7,
+    "terbaik": 2263.0,
+    "terburuk": 2195.0,
+    "std": 18.46,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.63,
+    "generasi_rata2": 65.6,
+    "waktu_rata2": 0.0523
+   }
+  },
+  "seleksi": {
+   "Turnamen": {
+    "rata2": 2239.2,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 20.27,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.3,
+    "generasi_rata2": 72.5,
+    "waktu_rata2": 0.0525
+   },
+   "Roulette wheel": {
+    "rata2": 2140.4,
+    "terbaik": 2198.0,
+    "terburuk": 2097.0,
+    "std": 26.28,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 6.61,
+    "generasi_rata2": 83,
+    "waktu_rata2": 0.051
+   }
+  },
+  "berulang": {
+   "2": {
+    "rata2": 909.0,
+    "terbaik": 909.0,
+    "terburuk": 909.0,
+    "std": 0.0,
+    "capai_optimum": 30,
+    "gap_rata2_persen": 0.0,
+    "generasi_rata2": 21.6,
+    "waktu_rata2": 0.025,
+    "nilai": [
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0,
+     909.0
+    ]
+   },
+   "3": {
+    "rata2": 2236.93,
+    "terbaik": 2269.0,
+    "terburuk": 2199.0,
+    "std": 16.37,
+    "capai_optimum": 0,
+    "gap_rata2_persen": 2.4,
+    "generasi_rata2": 78.2,
+    "waktu_rata2": 0.0475,
+    "nilai": [
+     2259.0,
+     2234.0,
+     2239.0,
+     2213.0,
+     2251.0,
+     2199.0,
+     2249.0,
+     2251.0,
+     2269.0,
+     2228.0,
+     2230.0,
+     2226.0,
+     2223.0,
+     2216.0,
+     2229.0,
+     2223.0,
+     2254.0,
+     2246.0,
+     2251.0,
+     2247.0,
+     2227.0,
+     2234.0,
+     2245.0,
+     2226.0,
+     2253.0,
+     2236.0,
+     2226.0,
+     2212.0,
+     2264.0,
+     2248.0
+    ]
+   }
+  },
+  "berulang_kuat": {
+   "rata2": 2287.47,
+   "terbaik": 2292.0,
+   "terburuk": 2274.0,
+   "std": 3.69,
+   "capai_optimum": 1,
+   "gap_rata2_persen": 0.2,
+   "generasi_rata2": 127.1,
+   "waktu_rata2": 0.3107
+  }
+ },
+ "daftar": {
+  "s2_1": {
+   "manual": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Susu"
+   ],
+   "greedy": [
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Sabun",
+    "Detergen",
+    "Mi instan"
+   ],
+   "dp": [
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Sabun",
+    "Detergen",
+    "Mi instan"
+   ]
+  },
+  "s2_2": {
+   "manual": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Detergen",
+    "Mi instan",
+    "Gas LPG 3 kg",
+    "Ayam potong",
+    "Ikan segar",
+    "Sayur & bumbu",
+    "Pasta gigi"
+   ],
+   "greedy": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Sabun",
+    "Detergen",
+    "Mi instan",
+    "Gas LPG 3 kg",
+    "Ikan segar",
+    "Sayur & bumbu",
+    "Pasta gigi",
+    "Sampo"
+   ],
+   "dp": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Sabun",
+    "Detergen",
+    "Mi instan",
+    "Gas LPG 3 kg",
+    "Ayam potong",
+    "Sayur & bumbu",
+    "Pasta gigi",
+    "Sampo"
+   ]
+  },
+  "s2_3": {
+   "manual": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Susu",
+    "Gas LPG 3 kg",
+    "Ayam potong",
+    "Barang-17",
+    "Barang-20",
+    "Barang-21",
+    "Barang-22",
+    "Barang-24",
+    "Barang-26",
+    "Barang-30",
+    "Barang-31",
+    "Barang-36",
+    "Barang-39",
+    "Barang-41",
+    "Barang-42",
+    "Barang-43",
+    "Barang-45",
+    "Barang-49",
+    "Barang-50"
+   ],
+   "greedy": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Sabun",
+    "Detergen",
+    "Mi instan",
+    "Gas LPG 3 kg",
+    "Ayam potong",
+    "Ikan segar",
+    "Sayur & bumbu",
+    "Pasta gigi",
+    "Sampo",
+    "Kopi",
+    "Barang-16",
+    "Barang-17",
+    "Barang-21",
+    "Barang-22",
+    "Barang-23",
+    "Barang-26",
+    "Barang-27",
+    "Barang-30",
+    "Barang-31",
+    "Barang-32",
+    "Barang-34",
+    "Barang-39",
+    "Barang-41",
+    "Barang-42",
+    "Barang-46",
+    "Barang-47",
+    "Barang-48",
+    "Barang-50"
+   ],
+   "dp": [
+    "Beras",
+    "Minyak goreng",
+    "Telur",
+    "Gula",
+    "Susu",
+    "Sabun",
+    "Detergen",
+    "Mi instan",
+    "Gas LPG 3 kg",
+    "Ayam potong",
+    "Ikan segar",
+    "Sayur & bumbu",
+    "Pasta gigi",
+    "Sampo",
+    "Kopi",
+    "Barang-16",
+    "Barang-17",
+    "Barang-21",
+    "Barang-22",
+    "Barang-26",
+    "Barang-27",
+    "Barang-31",
+    "Barang-32",
+    "Barang-34",
+    "Barang-39",
+    "Barang-41",
+    "Barang-42",
+    "Barang-43",
+    "Barang-45",
+    "Barang-46",
+    "Barang-47",
+    "Barang-48",
+    "Barang-50"
+   ]
+  }
+ }
+}
